@@ -1,0 +1,103 @@
+{
+  "_version": "1.0",
+  "_description": "Change ONLY this file to adapt the org hierarchy. Add/remove roles, change access levels, update portal_access. The rest of the system reads from this file.",
+  "tenant_id": "enterprise_corp",
+  "tenant_name": "Enterprise Corp",
+
+  "roles": {
+    "ceo": {
+      "display_name": "CEO",
+      "access_level": "L3",
+      "department": "executive",
+      "reports_to_role": null,
+      "portal_access": ["admin_portal"],
+      "can_approve_leaves": true,
+      "can_view_all_payroll": true
+    },
+    "cto": {
+      "display_name": "CTO",
+      "access_level": "L3",
+      "department": "technology",
+      "reports_to_role": "ceo",
+      "portal_access": ["admin_portal", "it_portal"],
+      "can_approve_leaves": true,
+      "can_view_all_payroll": true
+    },
+    "project_manager": {
+      "display_name": "Project Manager",
+      "access_level": "L2",
+      "department": "engineering",
+      "reports_to_role": "cto",
+      "portal_access": ["manager_portal"],
+      "can_approve_leaves": true,
+      "can_view_all_payroll": true
+    },
+    "hr_manager": {
+      "display_name": "HR Manager",
+      "access_level": "L2",
+      "department": "hr",
+      "reports_to_role": "ceo",
+      "portal_access": ["hr_portal", "manager_portal"],
+      "can_approve_leaves": true,
+      "can_view_all_payroll": true
+    },
+    "it_manager": {
+      "display_name": "IT Manager",
+      "access_level": "L2",
+      "department": "it",
+      "reports_to_role": "cto",
+      "portal_access": ["it_portal"],
+      "can_approve_leaves": true,
+      "can_view_all_payroll": true
+    },
+    "developer": {
+      "display_name": "Developer",
+      "access_level": "L1",
+      "department": "engineering",
+      "reports_to_role": "project_manager",
+      "portal_access": [],
+      "can_approve_leaves": false,
+      "can_view_all_payroll": false
+    },
+    "hr_specialist": {
+      "display_name": "HR Specialist",
+      "access_level": "L1",
+      "department": "hr",
+      "reports_to_role": "hr_manager",
+      "portal_access": ["hr_portal"],
+      "can_approve_leaves": false,
+      "can_view_all_payroll": false
+    },
+    "it_support": {
+      "display_name": "IT Support",
+      "access_level": "L1",
+      "department": "it",
+      "reports_to_role": "it_manager",
+      "portal_access": ["it_portal"],
+      "can_approve_leaves": false,
+      "can_view_all_payroll": false
+    },
+    "admin_specialist": {
+      "display_name": "Admin Specialist",
+      "access_level": "L1",
+      "department": "operations",
+      "reports_to_role": "ceo",
+      "portal_access": ["admin_portal"],
+      "can_approve_leaves": false,
+      "can_view_all_payroll": false
+    }
+  },
+
+  "access_level_definitions": {
+    "L1": "Individual contributor. Can view own data, file requests, search policies.",
+    "L2": "Team lead or manager. Can view team data, approve requests, access portals.",
+    "L3": "Executive or C-suite. Full visibility, all portal access, all approvals."
+  },
+
+  "portal_definitions": {
+    "hr_portal": "View and resolve employee complaints filed via HR agent.",
+    "it_portal": "View and resolve IT support tickets.",
+    "admin_portal": "View and resolve administrative tickets.",
+    "manager_portal": "Approve or deny leave requests from direct reports."
+  }
+}

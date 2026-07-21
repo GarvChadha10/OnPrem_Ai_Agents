@@ -1,0 +1,26 @@
+{
+  "user_id": "emp004",
+  "full_name": "David Kumar",
+  "assigned_hardware": [
+    {
+      "type": "Monitor",
+      "model": "Dell UltraSharp 27",
+      "serial": "MON-29452",
+      "issued_date": "2025-10-10"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "JetBrains All Products Pack",
+      "license_type": "Pro",
+      "expiry": "2026-12-08"
+    },
+    {
+      "name": "GitHub Copilot",
+      "license_type": "Business",
+      "expiry": "2027-02-23"
+    }
+  ],
+  "vpn_access": true,
+  "last_updated": "2026-07-13"
+}

@@ -1,0 +1,37 @@
+{
+  "user_id": "emp007",
+  "full_name": "Grace Patel",
+  "assigned_hardware": [
+    {
+      "type": "Monitor",
+      "model": "Dell UltraSharp 27",
+      "serial": "MON-29861",
+      "issued_date": "2025-04-03"
+    },
+    {
+      "type": "Laptop",
+      "model": "MacBook Pro M2",
+      "serial": "MBP-75465",
+      "issued_date": "2026-05-16"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2026-09-30"
+    },
+    {
+      "name": "GitHub Copilot",
+      "license_type": "Business",
+      "expiry": "2027-05-22"
+    },
+    {
+      "name": "JetBrains All Products Pack",
+      "license_type": "Pro",
+      "expiry": "2027-06-27"
+    }
+  ],
+  "vpn_access": false,
+  "last_updated": "2026-07-13"
+}

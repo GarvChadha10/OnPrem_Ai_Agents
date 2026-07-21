@@ -1,0 +1,31 @@
+{
+  "user_id": "emp010",
+  "full_name": "Jay Martinez",
+  "assigned_hardware": [
+    {
+      "type": "Laptop",
+      "model": "ThinkPad T14",
+      "serial": "TPD-93984",
+      "issued_date": "2025-03-18"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2027-05-25"
+    },
+    {
+      "name": "GitHub Copilot",
+      "license_type": "Business",
+      "expiry": "2026-11-13"
+    },
+    {
+      "name": "Office 365",
+      "license_type": "Enterprise",
+      "expiry": "2027-02-04"
+    }
+  ],
+  "vpn_access": true,
+  "last_updated": "2026-07-13"
+}

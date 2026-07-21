@@ -1,0 +1,34 @@
+{
+  "user_id": "emp003",
+  "full_name": "Carol Williams",
+  "month": "November 2024",
+  "salary_band": "L2-Eng",
+  "cost_centre": "ENG-001",
+  "gross_salary": 150000,
+  "deductions": {
+    "pf": 9000,
+    "professional_tax": 200,
+    "tds": 22500
+  },
+  "net_salary": 118300,
+  "currency": "INR",
+  "bank_account_last4": "3728",
+  "generated_on": "2024-11-30",
+  "payslip_history": [
+    {
+      "month": "October 2024",
+      "gross": 150000,
+      "net": 118300
+    },
+    {
+      "month": "September 2024",
+      "gross": 150000,
+      "net": 118300
+    },
+    {
+      "month": "August 2024",
+      "gross": 150000,
+      "net": 118300
+    }
+  ]
+}

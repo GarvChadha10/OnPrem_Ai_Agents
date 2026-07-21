@@ -1,0 +1,34 @@
+{
+  "user_id": "emp005",
+  "full_name": "Eve Johnson",
+  "month": "November 2024",
+  "salary_band": "L2-IT",
+  "cost_centre": "IT-001",
+  "gross_salary": 145000,
+  "deductions": {
+    "pf": 8700,
+    "professional_tax": 200,
+    "tds": 21750
+  },
+  "net_salary": 114350,
+  "currency": "INR",
+  "bank_account_last4": "7200",
+  "generated_on": "2024-11-30",
+  "payslip_history": [
+    {
+      "month": "October 2024",
+      "gross": 145000,
+      "net": 114350
+    },
+    {
+      "month": "September 2024",
+      "gross": 145000,
+      "net": 114350
+    },
+    {
+      "month": "August 2024",
+      "gross": 145000,
+      "net": 114350
+    }
+  ]
+}

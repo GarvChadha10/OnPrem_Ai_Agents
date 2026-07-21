@@ -1,0 +1,34 @@
+{
+  "user_id": "emp004",
+  "full_name": "David Kumar",
+  "month": "November 2024",
+  "salary_band": "L2-HR",
+  "cost_centre": "HR-001",
+  "gross_salary": 140000,
+  "deductions": {
+    "pf": 8400,
+    "professional_tax": 200,
+    "tds": 21000
+  },
+  "net_salary": 110400,
+  "currency": "INR",
+  "bank_account_last4": "6083",
+  "generated_on": "2024-11-30",
+  "payslip_history": [
+    {
+      "month": "October 2024",
+      "gross": 140000,
+      "net": 110400
+    },
+    {
+      "month": "September 2024",
+      "gross": 140000,
+      "net": 110400
+    },
+    {
+      "month": "August 2024",
+      "gross": 140000,
+      "net": 110400
+    }
+  ]
+}

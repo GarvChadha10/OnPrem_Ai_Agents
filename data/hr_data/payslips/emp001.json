@@ -1,0 +1,34 @@
+{
+  "user_id": "emp001",
+  "full_name": "Alice Chen",
+  "month": "November 2024",
+  "salary_band": "L3-Exec",
+  "cost_centre": "EXEC-001",
+  "gross_salary": 300000,
+  "deductions": {
+    "pf": 18000,
+    "professional_tax": 200,
+    "tds": 45000
+  },
+  "net_salary": 236800,
+  "currency": "INR",
+  "bank_account_last4": "2220",
+  "generated_on": "2024-11-30",
+  "payslip_history": [
+    {
+      "month": "October 2024",
+      "gross": 300000,
+      "net": 236800
+    },
+    {
+      "month": "September 2024",
+      "gross": 300000,
+      "net": 236800
+    },
+    {
+      "month": "August 2024",
+      "gross": 300000,
+      "net": 236800
+    }
+  ]
+}

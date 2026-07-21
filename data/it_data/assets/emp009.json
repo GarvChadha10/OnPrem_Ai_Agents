@@ -1,0 +1,21 @@
+{
+  "user_id": "emp009",
+  "full_name": "Ivan Rodriguez",
+  "assigned_hardware": [
+    {
+      "type": "Monitor",
+      "model": "Dell UltraSharp 27",
+      "serial": "MON-38584",
+      "issued_date": "2025-03-10"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2026-12-24"
+    }
+  ],
+  "vpn_access": false,
+  "last_updated": "2026-07-13"
+}

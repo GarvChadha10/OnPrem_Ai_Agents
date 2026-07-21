@@ -1,0 +1,31 @@
+{
+  "user_id": "emp003",
+  "full_name": "Carol Williams",
+  "assigned_hardware": [
+    {
+      "type": "Laptop",
+      "model": "MacBook Pro M2",
+      "serial": "MBP-41451",
+      "issued_date": "2026-02-01"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2027-01-17"
+    },
+    {
+      "name": "JetBrains All Products Pack",
+      "license_type": "Pro",
+      "expiry": "2026-09-24"
+    },
+    {
+      "name": "Office 365",
+      "license_type": "Enterprise",
+      "expiry": "2026-09-18"
+    }
+  ],
+  "vpn_access": true,
+  "last_updated": "2026-07-13"
+}

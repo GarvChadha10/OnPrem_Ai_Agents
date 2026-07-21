@@ -1,0 +1,21 @@
+{
+  "user_id": "emp008",
+  "full_name": "Hannah Brown",
+  "assigned_hardware": [
+    {
+      "type": "Monitor",
+      "model": "Dell UltraSharp 27",
+      "serial": "MON-20102",
+      "issued_date": "2025-12-11"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2026-09-07"
+    }
+  ],
+  "vpn_access": true,
+  "last_updated": "2026-07-13"
+}

@@ -1,0 +1,34 @@
+hr_leave:
+  primary: [leave_assistant]
+  allowed: [profile_read]      # needed for manager lookup in the leave flow
+  forbidden: [payroll_check, benefits_check, complaint, policy_search]
+
+hr_payroll:
+  primary: [payroll_check]
+  allowed: [profile_read]
+  forbidden: [leave_assistant, benefits_check, complaint, policy_search]
+
+hr_benefits:
+  primary: [benefits_check]
+  allowed: [policy_search]     # benefit-related policy questions are valid follow-ups
+  forbidden: [leave_assistant, payroll_check, complaint]
+
+hr_policy:
+  primary: [policy_search]
+  allowed: []
+  forbidden: [leave_assistant, payroll_check, benefits_check, complaint, profile_read]
+
+hr_complaint:
+  primary: [complaint]
+  allowed: [profile_read]      # needed to look up accused person
+  forbidden: [leave_assistant, payroll_check, benefits_check]
+
+hr_profile:
+  primary: [profile_read]
+  allowed: []
+  forbidden: [leave_assistant, payroll_check, benefits_check, complaint]
+
+unknown:
+  primary: []
+  allowed: [all]               # fallback: give all tools, current behaviour
+  forbidden: []

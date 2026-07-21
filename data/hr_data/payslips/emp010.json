@@ -1,0 +1,34 @@
+{
+  "user_id": "emp010",
+  "full_name": "Jay Martinez",
+  "month": "November 2024",
+  "salary_band": "L1-Admin",
+  "cost_centre": "ADM-001",
+  "gross_salary": 70000,
+  "deductions": {
+    "pf": 4200,
+    "professional_tax": 200,
+    "tds": 7000
+  },
+  "net_salary": 58600,
+  "currency": "INR",
+  "bank_account_last4": "3976",
+  "generated_on": "2024-11-30",
+  "payslip_history": [
+    {
+      "month": "October 2024",
+      "gross": 70000,
+      "net": 58600
+    },
+    {
+      "month": "September 2024",
+      "gross": 70000,
+      "net": 58600
+    },
+    {
+      "month": "August 2024",
+      "gross": 70000,
+      "net": 58600
+    }
+  ]
+}

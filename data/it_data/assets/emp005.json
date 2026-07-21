@@ -1,0 +1,26 @@
+{
+  "user_id": "emp005",
+  "full_name": "Eve Johnson",
+  "assigned_hardware": [
+    {
+      "type": "Laptop",
+      "model": "ThinkPad T14",
+      "serial": "TPD-67435",
+      "issued_date": "2026-01-20"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Adobe Creative Cloud",
+      "license_type": "Pro",
+      "expiry": "2027-04-02"
+    },
+    {
+      "name": "JetBrains All Products Pack",
+      "license_type": "Pro",
+      "expiry": "2027-02-22"
+    }
+  ],
+  "vpn_access": true,
+  "last_updated": "2026-07-13"
+}

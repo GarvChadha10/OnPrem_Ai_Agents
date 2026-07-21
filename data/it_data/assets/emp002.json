@@ -1,0 +1,27 @@
+{
+  "user_id": "emp002",
+  "full_name": "Bob Singh",
+  "assigned_hardware": [
+    {
+      "type": "Laptop",
+      "model": "MacBook Pro M2",
+      "serial": "MBP-87782",
+      "issued_date": "2025-03-22"
+    },
+    {
+      "type": "Monitor",
+      "model": "Dell UltraSharp 27",
+      "serial": "MON-57127",
+      "issued_date": "2025-09-10"
+    }
+  ],
+  "software_licenses": [
+    {
+      "name": "Office 365",
+      "license_type": "Enterprise",
+      "expiry": "2027-04-11"
+    }
+  ],
+  "vpn_access": false,
+  "last_updated": "2026-07-13"
+}

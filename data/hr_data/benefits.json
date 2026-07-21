@@ -1,0 +1,102 @@
+{
+  "tenant_id": "enterprise_corp",
+  "last_updated": "2024-11-01",
+  "benefits_by_role": {
+    "developer": {
+      "annual_leave_quota": 21,
+      "learning_budget_annual": 50000,
+      "laptop_refresh_cycle_years": 3,
+      "stock_options": { "eligible": true, "amount": "500 shares" }
+    },
+    "hr_specialist": {
+      "annual_leave_quota": 21,
+      "learning_budget_annual": 30000,
+      "laptop_refresh_cycle_years": 4,
+      "stock_options": { "eligible": false }
+    },
+    "project_manager": {
+      "annual_leave_quota": 25,
+      "learning_budget_annual": 75000,
+      "laptop_refresh_cycle_years": 3,
+      "stock_options": { "eligible": true, "amount": "1000 shares" }
+    },
+    "it_support": {
+      "annual_leave_quota": 21,
+      "learning_budget_annual": 40000,
+      "laptop_refresh_cycle_years": 3,
+      "stock_options": { "eligible": false }
+    },
+    "admin_specialist": {
+      "annual_leave_quota": 21,
+      "learning_budget_annual": 20000,
+      "laptop_refresh_cycle_years": 4,
+      "stock_options": { "eligible": false }
+    },
+    "hr_manager": {
+      "annual_leave_quota": 25,
+      "learning_budget_annual": 75000,
+      "laptop_refresh_cycle_years": 3,
+      "stock_options": { "eligible": true, "amount": "1000 shares" }
+    },
+    "it_manager": {
+      "annual_leave_quota": 25,
+      "learning_budget_annual": 75000,
+      "laptop_refresh_cycle_years": 3,
+      "stock_options": { "eligible": true, "amount": "1000 shares" }
+    },
+    "ceo": {
+      "annual_leave_quota": 30,
+      "learning_budget_annual": 200000,
+      "laptop_refresh_cycle_years": 2,
+      "stock_options": { "eligible": true, "amount": "10000 shares" }
+    },
+    "cto": {
+      "annual_leave_quota": 30,
+      "learning_budget_annual": 150000,
+      "laptop_refresh_cycle_years": 2,
+      "stock_options": { "eligible": true, "amount": "8000 shares" }
+    }
+  },
+  "benefits_by_level": {
+    "L1": {
+      "health_insurance": {
+        "provider": "Star Health",
+        "coverage_amount": 500000,
+        "family_covered": true
+      },
+      "provident_fund": {
+        "employer_contribution_pct": 12
+      },
+      "flexible_working": true,
+      "meal_allowance_monthly": 2000,
+      "travel_allowance_monthly": 3000
+    },
+    "L2": {
+      "health_insurance": {
+        "provider": "Star Health Premium",
+        "coverage_amount": 1000000,
+        "family_covered": true
+      },
+      "provident_fund": {
+        "employer_contribution_pct": 12
+      },
+      "flexible_working": true,
+      "meal_allowance_monthly": 4000,
+      "travel_allowance_monthly": 6000
+    },
+    "L3": {
+      "health_insurance": {
+        "provider": "HDFC Ergo Executive",
+        "coverage_amount": 2500000,
+        "family_covered": true
+      },
+      "provident_fund": {
+        "employer_contribution_pct": 12
+      },
+      "flexible_working": true,
+      "meal_allowance_monthly": 10000,
+      "travel_allowance_monthly": 15000,
+      "car_allowance_monthly": 20000
+    }
+  }
+}

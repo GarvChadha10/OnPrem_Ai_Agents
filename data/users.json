@@ -1,0 +1,206 @@
+[
+  {
+    "user_id": "emp001",
+    "username": "alice.chen",
+    "password": "Alice@2024",
+    "full_name": "Alice Chen",
+    "email": "alice.chen@enterprise-corp.com",
+    "role": "ceo",
+    "tenant_id": "enterprise_corp",
+    "manager_id": null,
+    "direct_reports": [
+      "emp002",
+      "emp004",
+      "emp010"
+    ],
+    "leave_balance": {
+      "casual": 12,
+      "sick": 10,
+      "earned": 21
+    },
+    "join_date": "2018-01-15",
+    "location": "Mumbai, India",
+    "phone": "+91-98100-00001"
+  },
+  {
+    "user_id": "emp002",
+    "username": "bob.singh",
+    "password": "Bob@2024",
+    "full_name": "Bob Singh",
+    "email": "bob.singh@enterprise-corp.com",
+    "role": "cto",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp001",
+    "direct_reports": [
+      "emp003",
+      "emp005"
+    ],
+    "leave_balance": {
+      "casual": 10,
+      "sick": 8,
+      "earned": 15
+    },
+    "join_date": "2019-03-10",
+    "location": "Bangalore, India",
+    "phone": "+91-98100-00002"
+  },
+  {
+    "user_id": "emp003",
+    "username": "carol.williams",
+    "password": "Carol@2024",
+    "full_name": "Carol Williams",
+    "email": "carol.williams@enterprise-corp.com",
+    "role": "project_manager",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp002",
+    "direct_reports": [
+      "emp006",
+      "emp007"
+    ],
+    "leave_balance": {
+      "casual": 8,
+      "sick": 6,
+      "earned": 12
+    },
+    "join_date": "2020-07-22",
+    "location": "Pune, India",
+    "phone": "+91-98100-00003"
+  },
+  {
+    "user_id": "emp004",
+    "username": "david.kumar",
+    "password": "David@2024",
+    "full_name": "David Kumar",
+    "email": "david.kumar@enterprise-corp.com",
+    "role": "hr_manager",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp001",
+    "direct_reports": [
+      "emp008"
+    ],
+    "leave_balance": {
+      "casual": 11,
+      "sick": 9,
+      "earned": 18
+    },
+    "join_date": "2019-11-01",
+    "location": "Mumbai, India",
+    "phone": "+91-98100-00004"
+  },
+  {
+    "user_id": "emp005",
+    "username": "eve.johnson",
+    "password": "Eve@2024",
+    "full_name": "Eve Johnson",
+    "email": "eve.johnson@enterprise-corp.com",
+    "role": "it_manager",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp002",
+    "direct_reports": [
+      "emp009"
+    ],
+    "leave_balance": {
+      "casual": 9,
+      "sick": 7,
+      "earned": 14
+    },
+    "join_date": "2021-02-15",
+    "location": "Bangalore, India",
+    "phone": "+91-98100-00005"
+  },
+  {
+    "user_id": "emp006",
+    "username": "frank.lee",
+    "password": "Frank@2024",
+    "full_name": "Frank Lee",
+    "email": "frank.lee@enterprise-corp.com",
+    "role": "developer",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp003",
+    "direct_reports": [],
+    "leave_balance": {
+      "casual": 3,
+      "sick": 2,
+      "earned": 8
+    },
+    "join_date": "2023-08-01",
+    "location": "Pune, India",
+    "phone": "+91-98100-00006"
+  },
+  {
+    "user_id": "emp007",
+    "username": "grace.patel",
+    "password": "Grace@2024",
+    "full_name": "Grace Patel",
+    "email": "grace.patel@enterprise-corp.com",
+    "role": "developer",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp003",
+    "direct_reports": [],
+    "leave_balance": {
+      "casual": 7,
+      "sick": 5,
+      "earned": 10
+    },
+    "join_date": "2022-05-11",
+    "location": "Pune, India",
+    "phone": "+91-98100-00007"
+  },
+  {
+    "user_id": "emp008",
+    "username": "hannah.brown",
+    "password": "Hannah@2024",
+    "full_name": "Hannah Brown",
+    "email": "hannah.brown@enterprise-corp.com",
+    "role": "hr_specialist",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp004",
+    "direct_reports": [],
+    "leave_balance": {
+      "casual": 8,
+      "sick": 6,
+      "earned": 12
+    },
+    "join_date": "2022-09-01",
+    "location": "Mumbai, India",
+    "phone": "+91-98100-00008"
+  },
+  {
+    "user_id": "emp009",
+    "username": "ivan.rodriguez",
+    "password": "Ivan@2024",
+    "full_name": "Ivan Rodriguez",
+    "email": "ivan.rodriguez@enterprise-corp.com",
+    "role": "it_support",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp005",
+    "direct_reports": [],
+    "leave_balance": {
+      "casual": 6,
+      "sick": 5,
+      "earned": 9
+    },
+    "join_date": "2023-11-20",
+    "location": "Bangalore, India",
+    "phone": "+91-98100-00009"
+  },
+  {
+    "user_id": "emp010",
+    "username": "jay.martinez",
+    "password": "Jay@2024",
+    "full_name": "Jay Martinez",
+    "email": "jay.martinez@enterprise-corp.com",
+    "role": "admin_specialist",
+    "tenant_id": "enterprise_corp",
+    "manager_id": "emp001",
+    "direct_reports": [],
+    "leave_balance": {
+      "casual": 8,
+      "sick": 7,
+      "earned": 14
+    },
+    "join_date": "2021-06-05",
+    "location": "Mumbai, India",
+    "phone": "+91-98100-00010"
+  }
+]
